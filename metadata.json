@@ -1,0 +1,6 @@
+{
+  "name": "Crucible Mobile Inbox",
+  "description": "Offline-first mobile PWA for capturing game dev ideas, playtest notes, voice memos, screenshots, and sketches straight to a private GitHub repository.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": []
+}

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0B1117" />
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="#131D26" stroke="#223242" stroke-width="6" />
+  <!-- Geometric Crucible vessel & spark drop -->
+  <path
+    d="M152 172 H360 L328 332 C324 352 306 368 286 368 H226 C206 368 188 352 184 332 Z"
+    fill="none"
+    stroke="#9BF2FF"
+    stroke-width="26"
+    stroke-linejoin="round"
+    stroke-linecap="round"
+  />
+  <path
+    d="M196 254 H316"
+    stroke="#9BF2FF"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-opacity="0.45"
+  />
+  <path
+    d="M256 112 L256 218 M222 184 L256 220 L290 184"
+    fill="none"
+    stroke="#9BF2FF"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
